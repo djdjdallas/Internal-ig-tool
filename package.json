@@ -1,0 +1,14 @@
+{
+  "name": "internal-ig-tool",
+  "version": "1.0.0",
+  "description": "Internal Instagram scraper CLI for building qualified outreach hit lists",
+  "private": true,
+  "scripts": {
+    "scrape": "node scripts/scrape-hitlist.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "csv-writer": "^1.6.0",
+    "instatouch": "^2.3.1"
+  }
+}
